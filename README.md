@@ -1,8 +1,8 @@
+# 🧠 Behavioral Health Analysis
+
 ## 📊 Dashboard Preview
 
 ![Dashboard](health_behavioral_preview.png)
-# 🧠 Behavioral Health Analysis
-
 ## 📌 Overview
 This project analyzes the relationship between sleep, stress, physical activity, BMI, and occupation using Power BI.  
 The objective is to uncover behavioral patterns that impact overall health and identify high-risk individuals.
