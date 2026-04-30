@@ -17,7 +17,13 @@ The objective is to uncover behavioral patterns that impact overall health and i
 - Detect individuals with high-risk health patterns  
 
 ---
+## 📌 Key Insights
 
+- Individuals with less than 6 hours of sleep show higher stress levels  
+- Certain occupations experience significantly higher stress  
+- Physical activity is lower in higher BMI categories
+
+---
 ## 📊 Dashboard Features
 - Job vs Stress Level  
 - Sleep Duration by Occupation  
@@ -67,3 +73,6 @@ CALCULATE(
     COUNT(Data[ID]),
     Data[Stress Level] > 7
 )
+
+## 🔗 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/akinyemi-tolulope-9197172a1
