@@ -1,3 +1,6 @@
+## 📊 Dashboard Preview
+
+![Dashboard](health_behavioral_preview.png)
 # 🧠 Behavioral Health Analysis
 
 ## 📌 Overview
